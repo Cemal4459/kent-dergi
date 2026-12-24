@@ -4,9 +4,11 @@
 
 I built this website for the Library Club at Istanbul Kent University. Readers can browse the magazine archive, open an issue in the browser or download the PDF.
 
+![TEKİR homepage with the issue archive and club introduction](docs/tekir.jpg)
+
 ## Inside the reader
 
-The [JavaScript reader](assets/js/viewer.js) uses PDF.js to render pages. Readers can jump to a page from its thumbnail, zoom in on the text and switch to full screen.
+The [JavaScript reader](assets/js/viewer.js) uses PDF.js to render pages. Readers can jump directly to a numbered page, zoom in on the text and switch to full screen.
 
 | File | Purpose |
 | --- | --- |
@@ -20,4 +22,4 @@ From the repository root, run `python -m http.server 8000 --bind 127.0.0.1` and 
 
 ## Türkçe
 
-TEKİR, İstanbul Kent Üniversitesi Kütüphanecilik Kulübü için geliştirdiğim dijital dergi sitesidir. Okurlar arşivden bir sayı seçebilir, küçük sayfa önizlemeleriyle dergide gezinebilir ve PDF dosyasını indirebilir.
+TEKİR, İstanbul Kent Üniversitesi Kütüphanecilik Kulübü için geliştirdiğim dijital dergi sitesidir. Okurlar arşivden bir sayı seçebilir, sayfa numarasıyla dergide gezinebilir ve PDF dosyasını indirebilir.
